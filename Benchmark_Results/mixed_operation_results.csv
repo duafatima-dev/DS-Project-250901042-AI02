@@ -1,0 +1,13 @@
+Data Structure,Operation,Count,Time (ms),Throughput (ops/sec)
+Dynamic Array,Insertion,2500,12.2736,203689
+AVL Tree,Insertion,2500,72.4514,34505.9
+Hash Table,Insertion,2500,16.8819,148088
+Dynamic Array,Search,2500,7.4508,335534
+AVL Tree,Search,2500,0.3546,7.0502e+06
+Hash Table,Search,2500,0.1555,1.60772e+07
+Dynamic Array,Stock Update,2500,6.7405,370892
+AVL Tree,Stock Update,2500,0.3693,6.76956e+06
+Hash Table,Stock Update,2500,0.1823,1.37137e+07
+Dynamic Array,Deletion,2500,5193.68,481.354
+AVL Tree,Deletion,2500,3.844,650364
+Hash Table,Deletion,2500,2.63,950570

@@ -1,0 +1,13 @@
+Dataset Size,Data Structure,Insertion Time (ms),Search Time (ms)
+10000,Dynamic Array,213.259,67.3208
+10000,AVL Tree,415.458,1.2806
+10000,Hash Table,203.275,0.288
+25000,Dynamic Array,586.791,152.574
+25000,AVL Tree,1320.4,1.9403
+25000,Hash Table,494.913,0.2327
+50000,Dynamic Array,1252.38,518.09
+50000,AVL Tree,2172.55,1.9869
+50000,Hash Table,970.793,0.2593
+100000,Dynamic Array,2052.21,1495.38
+100000,AVL Tree,4496.12,2.0312
+100000,Hash Table,1886.16,0.265
